@@ -41,10 +41,11 @@ function Home() {
           <p className="section-label">GET TO KNOW ME</p>
           <h2>About Me</h2>
           <p>
-            I'm Lesther, an aspiring IT professional with an interest
-            in web development, virtual assistance, and technology.
-            I enjoy learning new tools, solving problems, and
-            developing practical solutions.
+            I'm Jenny, a dedicated and aspiring Virtual Assistant
+            with a passion for helping individuals and businesses
+            stay organized and productive. I enjoy managing tasks,
+            learning new tools, providing administrative support,
+            and finding efficient ways to make everyday work easier.
           </p>
 
           <Link to="/Education" className="text-link">
@@ -55,12 +56,14 @@ function Home() {
         <div className="quick-info">
           <div className="info-card">
             <h3>Education</h3>
-            <p>BS Information Technology</p>
+            <p>Bachelor of Science in Accountancy</p>
           </div>
 
           <div className="info-card">
             <h3>Specialization</h3>
-            <p>Web Development</p>
+            <p>Customer Support</p>
+            <p>Administrative Assistance</p>
+            <p>Data Entry and Documentation</p>
           </div>
 
           <div className="info-card">

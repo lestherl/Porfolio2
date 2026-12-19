@@ -15,13 +15,16 @@ function Education() {
           <div className="timeline-dot"></div>
 
           <div className="portfolio-card">
-            <span className="card-year">2023 - Present</span>
-            <h2>Bachelor of Science in Information Technology</h2>
-            <h4>Your College / University Name</h4>
+            <span className="card-year">2022 - 2027</span>
+            <h2>Bachelor of Science in Accountancy</h2>
+            <h4>Mala Business College</h4>
             <p>
-              Currently pursuing a degree in Information Technology,
-              developing knowledge in programming, web development,
-              database management, and information systems.
+              Graduated with a degree in Accountancy, gaining
+  foundational knowledge in financial management,
+  bookkeeping, accounting principles, and financial
+  documentation. Developed strong analytical skills,
+  attention to detail, and organizational abilities
+  that support administrative and virtual assistance work.
             </p>
           </div>
         </div>
@@ -30,9 +33,9 @@ function Education() {
           <div className="timeline-dot"></div>
 
           <div className="portfolio-card">
-            <span className="card-year">Previous Years</span>
+            <span className="card-year">2020-2022</span>
             <h2>Senior High School</h2>
-            <h4>Your Previous School</h4>
+            <h4>Ema Emits College Phiilippines</h4>
             <p>
               Completed senior high school education and developed
               foundational academic and communication skills.
