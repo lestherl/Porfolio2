@@ -1,0 +1,99 @@
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: #fbf4e9;
+  border-bottom: 1px solid #eadbc8;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #422817;
+}
+
+.brand-logo {
+  width: 52px;
+  height: 52px;
+  border: 2px solid #70452b;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.brand h2 {
+  font-family: Georgia, serif;
+  margin: 0;
+  font-size: 23px;
+}
+
+.brand span {
+  font-size: 13px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-link {
+  color: #422817;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #a46b3e;
+  border-bottom: 2px solid #a46b3e;
+  padding-bottom: 6px;
+}
+
+.hire-btn {
+  background: #70452b;
+  color: white;
+  padding: 12px 23px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hire-btn:hover {
+  background: #422817;
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hire-btn {
+    padding: 10px 15px;
+  }
+
+  .nav-link {
+    font-size: 12px;
+  }
+}
